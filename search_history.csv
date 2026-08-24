@@ -1,0 +1,79 @@
+Timestamp,Question,Answer,PDF,Chunk,Search Mode,Alpha,Candidate-K,Top-K,Similarity,BM25 Score,Semantic Score,Hybrid Score,Reranker Score,Initial Rank,Final Rank,Query Type,Agreement,Reranking Used,Reranking Reason,Latency (ms),Context Chunks,Generation Succeeded,Gemini Error
+2026-08-23 19:42:08,"Difference between JDK, JRE and JVM?","The differences between JDK, JRE, and JVM are as follows:
+
+*   **JDK (Java Development Kit):**
+    *   The basic development system for Java programming.
+    *   Supports both compiling and running Java programs.
+    *   Includes a command-line programming environment and a JRE.
+    *   Required if you want to compile Java source code, as well as execute pre-compiled programs.
+    *   It is the Development Kit version of Java SE (Standard Edition).
+
+*   **JRE (Java Runtime Environment):**
+    *   Basic software that supports running standard Java programs that have already been compiled.
+    *   Includes a Java Virtual Machine (JVM) and all the standard Java classes.
+    *   It does not allow you to compile your own Java programs.
+    *   It is the Runtime Environment version of Java SE.
+
+*   **JVM (Java Virtual Machine):**
+    *   Is included within a JRE.
+    *   Supports not only the Java language but also other languages like Groovy, Clojure, Processing, Jython, and JRuby.",javanotes7-linked.pdf,5555,🧠 Adaptive Hybrid Search,0.4,30,5,98.56,1.0,0.964,0.9856,6.1366,1,1,Semantic,0.5,True,Low BM25/FAISS agreement (0.50 < 0.60); neural Cross-Encoder invoked to resolve divergent retrieval signals.,3613.31,,,
+2026-08-23 19:43:25,"Difference between JDK, JRE and JVM?","Here's the difference between JDK, JRE, and JVM based on the provided context:
+
+*   **JDK (Java Development Kit)**:
+    *   The basic development system for Java programming.
+    *   Supports both compiling and running Java programs.
+    *   Includes a command-line programming environment and a JRE.
+    *   Required if you want to compile Java source code, as well as execute pre-compiled programs.
+    *   It is the Development Kit version of Java SE.
+
+*   **JRE (Java Runtime Environment)**:
+    *   Basic software that supports running standard Java programs that have already been compiled.
+    *   Includes a Java Virtual Machine (JVM) and all the standard Java classes.
+    *   Can run Java programs but does not allow you to compile your own Java.
+    *   It is the Runtime Environment version of Java SE.
+
+*   **JVM (Java Virtual Machine)**:
+    *   A core component included within a JRE.
+    *   It can be targeted by various programming languages besides Java, such as Groovy, Clojure, Processing, Jython, and JRuby.",javanotes7-linked.pdf,5555,Hybrid Search,0.4,5,5,98.56,1.0,0.964,0.9856,,1,1,Semantic,0.0,False,Standard direct retrieval execution.,300.69,,,
+2026-08-23 19:43:56,"Difference between JDK, JRE and JVM?","Here's the difference between JDK, JRE, and JVM based on the provided context:
+
+*   **JDK (Java Development Kit):**
+    *   The basic software for Java programming that supports **both compiling and running** Java programs.
+    *   It includes a command-line programming environment and a JRE.
+    *   You need a JDK if you want to compile Java source code, as well as execute pre-compiled programs.
+    *   It is the Development Kit version of Java SE.
+
+*   **JRE (Java Runtime Environment):**
+    *   Basic software that supports **running** standard Java programs that have already been compiled.
+    *   It includes a Java Virtual Machine (JVM) and all the standard Java classes.
+    *   It does not allow you to compile your own Java programs.
+    *   It is the Runtime Environment version of Java SE.
+
+*   **JVM (Java Virtual Machine):**
+    *   It is included within a JRE.
+    *   It is a target for various programming languages, allowing them to enjoy its advantages.
+    *   The JVM has added features specifically to support other languages like Groovy, Clojure, Processing, Jython, and JRuby.",javanotes7-linked.pdf,5555,🔄 Hybrid + Reranker,0.4,30,5,98.56,1.0,0.964,0.9856,6.1366,1,1,Semantic,0.0,True,Standard direct retrieval execution.,2719.3,,,
+2026-08-23 19:44:12,"Difference between JDK, JRE and JVM?","Here's the difference between JDK, JRE, and JVM based on the provided context:
+
+*   **JVM (Java Virtual Machine)**:
+    *   An imaginary computer whose machine language is Java bytecode.
+    *   Refers to computer programs that act as interpreters for programs written in bytecode.
+    *   You need a JVM to run Java programs on your computer.
+
+*   **JRE (Java Runtime Environment)**:
+    *   Basic software that supports running standard Java programs that have already been compiled.
+    *   It includes a Java Virtual Machine (JVM) and all the standard Java classes.
+
+*   **JDK (Java Development Kit)**:
+    *   Basic software that supports both compiling and running Java programs.
+    *   It includes a command-line programming environment as well as a JRE.
+    *   You need a JDK if you want to compile Java source code, as well as executing pre-compiled programs.
+
+**Key Differences:**
+
+*   The **JVM** is the core component responsible for executing Java bytecode.
+*   The **JRE** packages the JVM along with standard Java classes, allowing you to run pre-compiled Java programs.
+*   The **JDK** is the most complete package, encompassing the JRE (and thus the JVM) plus development tools like a compiler, enabling you to both compile and run Java programs.",javanotes7-linked.pdf,191,Semantic Search,1.0,5,5,100.0,0.6363,1.0,1.0,,1,1,Semantic,0.0,False,Standard direct retrieval execution.,255.4,,,
+2026-08-23 20:02:01,What is method overriding?,"The retrieved PDF context does not provide a definition for ""method overriding.""",javanotes5.pdf,1739,BM25 Keyword Search,0.0,4,4,100.0,1.0,0.7238,1.0,,1,1,Semantic,0.0,False,Standard direct retrieval execution.,226.45,,,
+2026-08-24 19:00:22,What is a lambda function?,⚠️ Gemini API key is not configured (`GEMINI_API_KEY` missing). Multi-chunk retrieval succeeded and sources are displayed below.,Tutorial_EDIT_compressed.pdf,132,🧠 Adaptive Hybrid Search,0.4,30,5,90.91,0.8486,1.0,0.9091,6.731,1,1,Technical,0.4,True,Agreement < threshold,45.2,5.0,False,APIKeyMissing
+2026-08-24 19:01:52,What is a lambda function?,⚠️ Gemini API key is not configured (`GEMINI_API_KEY` missing). Multi-chunk retrieval succeeded and sources are displayed below.,Tutorial_EDIT_compressed.pdf,132,🧠 Adaptive Hybrid Search,0.4,30,5,90.91,0.8486,1.0,0.9091,6.731,1,1,Technical,0.4,True,Agreement < threshold,45.2,5.0,False,APIKeyMissing

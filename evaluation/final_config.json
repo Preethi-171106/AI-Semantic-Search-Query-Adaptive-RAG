@@ -1,0 +1,10 @@
+{
+  "alpha": 0.4,
+  "candidate_k": 30,
+  "agreement_threshold": 0.6,
+  "benchmark_queries": 18,
+  "corpus_chunks": 748,
+  "dense_model": "all-MiniLM-L6-v2",
+  "cross_encoder": "ms-marco-MiniLM-L-6-v2",
+  "generation_model": "gemini-2.5-flash"
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "What is a lambda function?",
+    "category": "Exact Keyword",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [131, 132],
+    "expected_answer": "A lambda function is an anonymous inline function defined using the lambda keyword in Python that can accept arguments and returns the result of a single evaluated expression.",
+    "required_concepts": ["lambda", "anonymous", "function", "single expression"]
+  },
+  {
+    "query_id": "Q02",
+    "query": "json serialization and deserializing",
+    "category": "Exact Keyword",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [286, 287],
+    "expected_answer": "JSON serialization converts Python data hierarchies into string representations using json.dumps(), while deserializing converts JSON strings back into Python objects using json.loads() or json.load().",
+    "required_concepts": ["json", "serialization", "deserializing", "dumps", "loads"]
+  },
+  {
+    "query_id": "Q03",
+    "query": "issubclass to check class inheritance",
+    "category": "Exact Keyword",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [380, 381],
+    "expected_answer": "The built-in function issubclass(class, classinfo) checks class inheritance and returns True if class is a subclass of classinfo.",
+    "required_concepts": ["issubclass", "class", "inheritance", "subclass"]
+  },
+  {
+    "query_id": "Q04",
+    "query": "open file in python reading and writing files",
+    "category": "Exact Keyword",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [271],
+    "expected_answer": "The open() function opens a file in Python, returning a file object with specific access modes such as 'r' for reading and 'w' for writing.",
+    "required_concepts": ["open", "file", "reading", "writing", "mode"]
+  },
+  {
+    "query_id": "Q05",
+    "query": "How to create compact new sequences using mathematical transformation syntax?",
+    "category": "Semantic",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [156],
+    "expected_answer": "List comprehensions provide a concise way to create new sequences by applying an expression to each element of an iterable using bracket syntax and for clauses.",
+    "required_concepts": ["list comprehension", "brackets", "for", "sequence", "iterable"]
+  },
+  {
+    "query_id": "Q06",
+    "query": "Technique for creating iterators using custom yield execution resumption",
+    "category": "Semantic",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [398],
+    "expected_answer": "Generators are a simple and powerful tool for creating iterators using functions written with the yield statement to resume execution where they left off.",
+    "required_concepts": ["generator", "yield", "iterator", "execution"]
+  },
+  {
+    "query_id": "Q07",
+    "query": "Converting complex nested data structures into portable text format for storage",
+    "category": "Semantic",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [286, 287],
+    "expected_answer": "The json module allows serializing complex nested Python dictionaries and lists into standard JSON text strings for portable storage and interchange.",
+    "required_concepts": ["json", "serializing", "nested", "text", "storage"]
+  },
+  {
+    "query_id": "Q08",
+    "query": "How to catch and manage runtime errors safely without crashing",
+    "category": "Semantic",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [300, 301, 307],
+    "expected_answer": "Runtime errors and exceptions are caught and handled safely using try and except statement clauses in Python to prevent program termination.",
+    "required_concepts": ["try", "except", "exception", "errors", "handling"]
+  },
+  {
+    "query_id": "Q09",
+    "query": "Explain list comprehension syntax with for loop brackets",
+    "category": "Mixed",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [156],
+    "expected_answer": "List comprehension syntax consists of brackets containing an expression followed by a for clause and zero or more for or if clauses.",
+    "required_concepts": ["list comprehension", "brackets", "for", "clause", "expression"]
+  },
+  {
+    "query_id": "Q10",
+    "query": "Handling exceptions using try except and multiple exception classes",
+    "category": "Mixed",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [300, 301, 302],
+    "expected_answer": "Exceptions can be handled by specifying multiple except clauses for different exception classes or using a parenthesized tuple of exception classes.",
+    "required_concepts": ["try", "except", "exception", "multiple classes"]
+  },
+  {
+    "query_id": "Q11",
+    "query": "Creating anonymous small functions with lambda expressions",
+    "category": "Mixed",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [131, 132],
+    "expected_answer": "Anonymous small functions can be created with the lambda keyword and are syntactically restricted to a single expression.",
+    "required_concepts": ["anonymous", "lambda", "function", "single expression"]
+  },
+  {
+    "query_id": "Q12",
+    "query": "Defining base class methods and multiple inheritance in Python classes",
+    "category": "Mixed",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [380, 381],
+    "expected_answer": "Multiple inheritance is supported in Python class definitions by listing multiple base classes in parentheses, resolved through method resolution order.",
+    "required_concepts": ["multiple inheritance", "base class", "methods", "classes"]
+  },
+  {
+    "query_id": "Q13",
+    "query": "Dictionary keys mutable lists immutable tuples associative arrays",
+    "category": "Multi-term",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [177, 178],
+    "expected_answer": "Dictionary keys in Python must be of an immutable type like strings, numbers, or tuples containing immutable objects; mutable types like lists cannot be keys.",
+    "required_concepts": ["dictionary", "keys", "immutable", "mutable", "tuples", "lists"]
+  },
+  {
+    "query_id": "Q14",
+    "query": "Import module names from fibo sys path functions",
+    "category": "Multi-term",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [205],
+    "expected_answer": "Modules are imported using import statements, and module search paths are managed via sys.path which contains directories searched for module files.",
+    "required_concepts": ["import", "module", "sys.path", "functions"]
+  },
+  {
+    "query_id": "Q15",
+    "query": "Passing variable positional arguments and keyword parameters using args kwargs",
+    "category": "Multi-term",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [123, 125],
+    "expected_answer": "Functions can accept an arbitrary number of positional arguments with *args and keyword arguments with **kwargs in parameter definitions.",
+    "required_concepts": ["positional arguments", "keyword arguments", "args", "kwargs", "parameters"]
+  },
+  {
+    "query_id": "Q16",
+    "query": "Ways to iterate backwards over a sequence with custom stop iteration protocol",
+    "category": "Challenging",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [397, 398],
+    "expected_answer": "Reverse iteration over sequences can be performed using the reversed() built-in or implementing an iterator class with __iter__() and __next__() raising StopIteration.",
+    "required_concepts": ["iterate", "reversed", "iterator", "StopIteration", "sequence"]
+  },
+  {
+    "query_id": "Q17",
+    "query": "Modifying mutable collections versus immutable types like strings and integers",
+    "category": "Challenging",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [78, 178],
+    "expected_answer": "Mutable collections such as lists and dictionaries can be modified in place, whereas immutable types like strings, integers, and tuples cannot be altered after creation.",
+    "required_concepts": ["mutable", "immutable", "lists", "strings", "integers", "modified"]
+  },
+  {
+    "query_id": "Q18",
+    "query": "Saving structured data to file using standard library serialization tools",
+    "category": "Challenging",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "relevant_chunk_ids": [285, 286, 287],
+    "expected_answer": "Structured data can be saved to files using the json module's json.dump() function to serialize objects into a file stream in JSON format.",
+    "required_concepts": ["json", "serialization", "file", "dump", "structured data"]
+  }
+]

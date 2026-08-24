@@ -1,0 +1,6 @@
+Category,num_queries,Hybrid_MRR,Hybrid_P@5,Hybrid_R@5,Reranked_MRR,Reranked_P@5,Reranked_R@5,Adaptive_MRR,Adaptive_P@5,Adaptive_R@5,Adaptive_Reranked_Count,Adaptive_Reranking_Rate,MRR_Gain_vs_Hybrid_Percent,MRR_Gain_vs_Reranker_Percent
+Challenging,3,0.4444,0.2,0.3889,0.8333,0.3333,0.6667,0.8333,0.3333,0.6667,3,100.0,87.5,0.0
+Exact Keyword,4,0.875,0.35,1.0,0.8125,0.35,1.0,0.8125,0.35,1.0,3,75.0,-7.14,0.0
+Mixed,4,0.875,0.35,0.9167,0.5625,0.35,0.9167,0.75,0.35,0.9167,2,50.0,-14.29,33.33
+Multi-term,3,0.4,0.2,0.6667,0.2222,0.2,0.5,0.3333,0.1333,0.3333,1,33.33,-16.67,50.0
+Semantic,4,0.375,0.1,0.375,0.3333,0.15,0.5,0.3333,0.15,0.5,4,100.0,-11.11,0.0

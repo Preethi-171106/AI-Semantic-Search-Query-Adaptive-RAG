@@ -1,0 +1,18 @@
+{
+  "statistical_test": {
+    "test": "Wilcoxon signed-rank test (two-sided)",
+    "statistic": 18.5,
+    "p_value": 0.3580133237520271,
+    "is_significant": false,
+    "significance_threshold": 0.05,
+    "interpretation": "Not statistically significant (p >= 0.05)"
+  },
+  "hybrid_mrr": 0.6191358024691358,
+  "reranked_mrr": 0.5617283950617283,
+  "mrr_improvement_percent": -9.27,
+  "precision5_improvement_percent": 13.64,
+  "recall5_improvement_percent": 6.76,
+  "best_candidate_k": 30,
+  "best_alpha": 0.4,
+  "num_queries": 18
+}

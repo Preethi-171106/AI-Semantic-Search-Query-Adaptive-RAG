@@ -1,0 +1,91 @@
+query_id,query,category,retrieval_method,top_k,retrieval_latency_ms,generation_latency_ms,end_to_end_latency_ms,groundedness_score,context_relevance_score,answer_relevance_score,citation_accuracy,context_utilization,hallucination_rate,unsupported_claim_count,composite_rag_quality,generation_success,best_retrieval_score
+Q01,What is a lambda function?,Exact Keyword,BM25 + RAG,5,17.18,4195.13,4212.31,1.0,1.0,0.84,1.0,0.7917,0.0,0,0.96,True,1.0
+Q02,json serialization and deserializing,Exact Keyword,BM25 + RAG,5,29.69,4426.77,4456.47,0.9167,0.92,0.6308,1.0,0.7661,0.0833,1,0.8585,True,1.0
+Q03,issubclass to check class inheritance,Exact Keyword,BM25 + RAG,5,32.94,2457.5,2490.44,1.0,1.0,0.91,1.0,0.76,0.0,0,0.9775,True,1.0
+Q04,open file in python reading and writing files,Exact Keyword,BM25 + RAG,5,28.73,9143.04,9171.76,1.0,1.0,0.9,1.0,0.8972,0.0,0,0.975,True,1.0
+Q05,How to create compact new sequences using mathematical transformation syntax?,Semantic,BM25 + RAG,5,23.95,6881.34,6905.3,1.0,0.69,0.6987,1.0,0.7955,0.0,0,0.8472,True,1.0
+Q06,Technique for creating iterators using custom yield execution resumption,Semantic,BM25 + RAG,5,21.46,2639.21,2660.67,1.0,0.85,0.9143,1.0,0.9123,0.0,0,0.9411,True,1.0
+Q07,Converting complex nested data structures into portable text format for storage,Semantic,BM25 + RAG,5,23.92,264.14,288.06,1.0,0.8667,0.1878,1.0,0.9231,0.0,0,0.7636,True,1.0
+Q08,How to catch and manage runtime errors safely without crashing,Semantic,BM25 + RAG,5,12.26,258.49,270.74,1.0,0.6629,0.09,1.0,0.88,0.0,0,0.6882,True,1.0
+Q09,Explain list comprehension syntax with for loop brackets,Mixed,BM25 + RAG,5,30.52,898.32,928.84,1.0,0.9,0.1556,1.0,0.875,0.0,0,0.7639,True,1.0
+Q10,Handling exceptions using try except and multiple exception classes,Mixed,BM25 + RAG,5,22.65,770.69,793.35,1.0,0.675,0.4,1.0,0.8333,0.0,0,0.7688,True,1.0
+Q11,Creating anonymous small functions with lambda expressions,Mixed,BM25 + RAG,5,22.44,1421.46,1443.9,0.8,0.9,0.0,1.0,0.8095,0.2,1,0.655,True,1.0
+Q12,Defining base class methods and multiple inheritance in Python classes,Mixed,BM25 + RAG,5,23.72,1341.56,1365.29,1.0,0.925,0.1304,1.0,0.8333,0.0,0,0.7639,True,1.0
+Q13,Dictionary keys mutable lists immutable tuples associative arrays,Multi-term,BM25 + RAG,5,20.81,293.47,314.27,0.75,1.0,0.1621,1.0,0.8636,0.25,1,0.703,True,1.0
+Q14,Import module names from fibo sys path functions,Multi-term,BM25 + RAG,5,23.6,310.81,334.41,1.0,1.0,0.5875,1.0,0.8519,0.0,0,0.8969,True,1.0
+Q15,Passing variable positional arguments and keyword parameters using args kwargs,Multi-term,BM25 + RAG,5,33.41,229.19,262.6,1.0,0.8667,0.3658,1.0,0.8333,0.0,0,0.8081,True,1.0
+Q16,Ways to iterate backwards over a sequence with custom stop iteration protocol,Challenging,BM25 + RAG,5,26.86,257.94,284.79,1.0,0.77,0.1829,1.0,0.8636,0.0,0,0.7382,True,1.0
+Q17,Modifying mutable collections versus immutable types like strings and integers,Challenging,BM25 + RAG,5,25.83,255.11,280.95,1.0,0.7333,0.3717,1.0,0.8095,0.0,0,0.7762,True,1.0
+Q18,Saving structured data to file using standard library serialization tools,Challenging,BM25 + RAG,5,28.57,225.11,253.67,1.0,0.8533,0.1517,1.0,0.7778,0.0,0,0.7512,True,1.0
+Q01,What is a lambda function?,Exact Keyword,FAISS + RAG,5,14.28,224.01,238.29,1.0,1.0,0.7125,1.0,0.8571,0.0,0,0.9281,True,1.0
+Q02,json serialization and deserializing,Exact Keyword,FAISS + RAG,5,17.59,237.06,254.65,1.0,0.92,0.145,1.0,0.8261,0.0,0,0.7662,True,1.0
+Q03,issubclass to check class inheritance,Exact Keyword,FAISS + RAG,5,20.32,245.39,265.71,1.0,1.0,0.82,1.0,0.8333,0.0,0,0.955,True,1.0
+Q04,open file in python reading and writing files,Exact Keyword,FAISS + RAG,5,21.87,234.83,256.7,1.0,1.0,0.2617,1.0,0.8421,0.0,0,0.8154,True,1.0
+Q05,How to create compact new sequences using mathematical transformation syntax?,Semantic,FAISS + RAG,5,15.76,225.05,240.8,1.0,0.39,0.07,1.0,0.8571,0.0,0,0.615,True,1.0
+Q06,Technique for creating iterators using custom yield execution resumption,Semantic,FAISS + RAG,5,19.72,213.82,233.54,0.6667,0.775,0.175,1.0,0.8,0.3333,1,0.6208,True,1.0
+Q07,Converting complex nested data structures into portable text format for storage,Semantic,FAISS + RAG,5,18.15,245.45,263.6,1.0,0.44,0.2578,1.0,0.8333,0.0,0,0.6744,True,1.0
+Q08,How to catch and manage runtime errors safely without crashing,Semantic,FAISS + RAG,5,26.37,238.45,264.81,0.8333,0.4857,0.23,1.0,0.8261,0.1667,1,0.6206,True,1.0
+Q09,Explain list comprehension syntax with for loop brackets,Mixed,FAISS + RAG,5,24.79,317.96,342.75,1.0,0.54,0.0856,1.0,0.913,0.0,0,0.6564,True,1.0
+Q10,Handling exceptions using try except and multiple exception classes,Mixed,FAISS + RAG,5,30.33,274.3,304.63,1.0,0.825,0.5187,1.0,0.8571,0.0,0,0.8359,True,1.0
+Q11,Creating anonymous small functions with lambda expressions,Mixed,FAISS + RAG,5,27.6,220.13,247.72,1.0,0.9,0.5592,1.0,0.8571,0.0,0,0.8648,True,1.0
+Q12,Defining base class methods and multiple inheritance in Python classes,Mixed,FAISS + RAG,5,24.25,236.74,260.99,1.0,0.925,0.2393,1.0,0.88,0.0,0,0.7911,True,1.0
+Q13,Dictionary keys mutable lists immutable tuples associative arrays,Multi-term,FAISS + RAG,5,30.29,378.4,408.7,1.0,1.0,0.4062,1.0,0.8636,0.0,0,0.8516,True,1.0
+Q14,Import module names from fibo sys path functions,Multi-term,FAISS + RAG,5,22.72,282.41,305.13,1.0,0.6286,0.3125,1.0,0.8182,0.0,0,0.7353,True,1.0
+Q15,Passing variable positional arguments and keyword parameters using args kwargs,Multi-term,FAISS + RAG,5,30.99,376.54,407.54,1.0,0.8,0.3658,1.0,0.8333,0.0,0,0.7915,True,1.0
+Q16,Ways to iterate backwards over a sequence with custom stop iteration protocol,Challenging,FAISS + RAG,5,21.09,284.51,305.61,1.0,0.465,0.1829,1.0,0.8636,0.0,0,0.662,True,1.0
+Q17,Modifying mutable collections versus immutable types like strings and integers,Challenging,FAISS + RAG,5,28.18,277.19,305.37,1.0,0.5333,0.3717,1.0,0.8095,0.0,0,0.7263,True,1.0
+Q18,Saving structured data to file using standard library serialization tools,Challenging,FAISS + RAG,5,32.44,273.56,306.0,1.0,0.6533,0.1732,1.0,0.8333,0.0,0,0.7066,True,1.0
+Q01,What is a lambda function?,Exact Keyword,Hybrid + RAG,5,23.95,244.54,268.49,1.0,1.0,0.7125,1.0,0.8571,0.0,0,0.9281,True,0.9092
+Q02,json serialization and deserializing,Exact Keyword,Hybrid + RAG,5,35.33,397.07,432.41,1.0,0.92,0.145,1.0,0.8261,0.0,0,0.7662,True,0.9002
+Q03,issubclass to check class inheritance,Exact Keyword,Hybrid + RAG,5,19.77,440.33,460.1,1.0,1.0,0.82,1.0,0.8333,0.0,0,0.955,True,1.0
+Q04,open file in python reading and writing files,Exact Keyword,Hybrid + RAG,5,25.21,487.01,512.22,1.0,1.0,0.3317,1.0,0.8261,0.0,0,0.8329,True,0.9778
+Q05,How to create compact new sequences using mathematical transformation syntax?,Semantic,Hybrid + RAG,5,29.87,535.09,564.96,0.6667,0.845,0.0887,1.0,0.85,0.3333,1,0.6168,True,0.8087
+Q06,Technique for creating iterators using custom yield execution resumption,Semantic,Hybrid + RAG,5,29.74,275.52,305.26,0.6667,0.925,0.1527,1.0,0.8261,0.3333,1,0.6528,True,0.9433
+Q07,Converting complex nested data structures into portable text format for storage,Semantic,Hybrid + RAG,5,28.33,238.0,266.34,1.0,0.8667,0.1878,1.0,0.9231,0.0,0,0.7636,True,0.8296
+Q08,How to catch and manage runtime errors safely without crashing,Semantic,Hybrid + RAG,5,23.59,1043.4,1066.99,1.0,0.5771,0.3,1.0,0.9167,0.0,0,0.7193,True,0.8838
+Q09,Explain list comprehension syntax with for loop brackets,Mixed,Hybrid + RAG,5,20.65,1109.6,1130.25,1.0,0.8,0.1556,1.0,0.875,0.0,0,0.7389,True,0.9097
+Q10,Handling exceptions using try except and multiple exception classes,Mixed,Hybrid + RAG,5,29.2,648.83,678.04,1.0,0.75,0.5187,1.0,0.8571,0.0,0,0.8172,True,0.8713
+Q11,Creating anonymous small functions with lambda expressions,Mixed,Hybrid + RAG,5,27.31,721.64,748.95,0.8,0.9,0.0,1.0,0.8095,0.2,1,0.655,True,0.8501
+Q12,Defining base class methods and multiple inheritance in Python classes,Mixed,Hybrid + RAG,5,29.9,495.02,524.93,1.0,0.925,0.1304,1.0,0.8333,0.0,0,0.7639,True,0.9107
+Q13,Dictionary keys mutable lists immutable tuples associative arrays,Multi-term,Hybrid + RAG,5,27.55,527.89,555.45,1.0,1.0,0.4062,1.0,0.8636,0.0,0,0.8516,True,0.9408
+Q14,Import module names from fibo sys path functions,Multi-term,Hybrid + RAG,5,31.63,548.04,579.66,1.0,1.0,0.5875,1.0,0.8519,0.0,0,0.8969,True,0.9309
+Q15,Passing variable positional arguments and keyword parameters using args kwargs,Multi-term,Hybrid + RAG,5,26.37,510.83,537.19,1.0,0.8667,0.3658,1.0,0.8333,0.0,0,0.8081,True,1.0
+Q16,Ways to iterate backwards over a sequence with custom stop iteration protocol,Challenging,Hybrid + RAG,5,35.57,389.31,424.88,1.0,0.77,0.1829,1.0,0.8636,0.0,0,0.7382,True,1.0
+Q17,Modifying mutable collections versus immutable types like strings and integers,Challenging,Hybrid + RAG,5,23.2,305.17,328.37,1.0,0.7333,0.3717,1.0,0.8095,0.0,0,0.7762,True,1.0
+Q18,Saving structured data to file using standard library serialization tools,Challenging,Hybrid + RAG,5,30.17,275.23,305.39,1.0,0.7867,0.1517,1.0,0.7778,0.0,0,0.7346,True,0.8914
+Q01,What is a lambda function?,Exact Keyword,Full Cross-Encoder + RAG,5,840.76,278.23,1118.99,1.0,1.0,0.7125,1.0,0.8571,0.0,0,0.9281,True,0.9092
+Q02,json serialization and deserializing,Exact Keyword,Full Cross-Encoder + RAG,5,909.15,248.22,1157.38,1.0,0.92,0.145,1.0,0.8261,0.0,0,0.7662,True,0.9002
+Q03,issubclass to check class inheritance,Exact Keyword,Full Cross-Encoder + RAG,5,914.92,382.2,1297.13,1.0,1.0,0.82,1.0,0.8333,0.0,0,0.955,True,1.0
+Q04,open file in python reading and writing files,Exact Keyword,Full Cross-Encoder + RAG,5,877.17,419.47,1296.64,1.0,1.0,0.4017,1.0,0.8,0.0,0,0.8504,True,0.8654
+Q05,How to create compact new sequences using mathematical transformation syntax?,Semantic,Full Cross-Encoder + RAG,5,967.96,425.59,1393.55,1.0,0.775,0.2912,1.0,0.875,0.0,0,0.7665,True,0.5014
+Q06,Technique for creating iterators using custom yield execution resumption,Semantic,Full Cross-Encoder + RAG,5,881.75,223.95,1105.7,1.0,0.775,0.175,1.0,0.85,0.0,0,0.7375,True,0.7211
+Q07,Converting complex nested data structures into portable text format for storage,Semantic,Full Cross-Encoder + RAG,5,945.17,371.49,1316.66,1.0,0.72,0.1878,1.0,0.9231,0.0,0,0.727,True,0.8296
+Q08,How to catch and manage runtime errors safely without crashing,Semantic,Full Cross-Encoder + RAG,5,896.74,4016.82,4913.56,0.4286,0.6571,0.92,1.0,0.4694,0.5714,4,0.6943,True,0.5127
+Q09,Explain list comprehension syntax with for loop brackets,Mixed,Full Cross-Encoder + RAG,5,974.23,2526.84,3501.06,1.0,0.8,0.7977,1.0,0.84,0.0,0,0.8994,True,0.7233
+Q10,Handling exceptions using try except and multiple exception classes,Mixed,Full Cross-Encoder + RAG,5,877.9,4847.9,5725.8,1.0,0.75,0.8187,1.0,0.8152,0.0,0,0.8922,True,0.7978
+Q11,Creating anonymous small functions with lambda expressions,Mixed,Full Cross-Encoder + RAG,5,981.28,3254.01,4235.29,1.0,0.9,0.8833,1.0,0.8684,0.0,0,0.9458,True,0.8501
+Q12,Defining base class methods and multiple inheritance in Python classes,Mixed,Full Cross-Encoder + RAG,5,868.58,40955.96,41824.54,1.0,0.925,0.1304,1.0,0.8333,0.0,0,0.7639,True,0.9107
+Q13,Dictionary keys mutable lists immutable tuples associative arrays,Multi-term,Full Cross-Encoder + RAG,5,1017.72,444.68,1462.4,1.0,1.0,0.3025,1.0,0.8636,0.0,0,0.8256,True,0.77
+Q14,Import module names from fibo sys path functions,Multi-term,Full Cross-Encoder + RAG,5,992.5,304.15,1296.65,1.0,1.0,0.5875,1.0,0.8519,0.0,0,0.8969,True,0.9309
+Q15,Passing variable positional arguments and keyword parameters using args kwargs,Multi-term,Full Cross-Encoder + RAG,5,931.26,295.86,1227.12,1.0,0.8,0.3658,1.0,0.8333,0.0,0,0.7915,True,1.0
+Q16,Ways to iterate backwards over a sequence with custom stop iteration protocol,Challenging,Full Cross-Encoder + RAG,5,835.48,235.88,1071.35,1.0,0.695,0.1829,1.0,0.8636,0.0,0,0.7195,True,1.0
+Q17,Modifying mutable collections versus immutable types like strings and integers,Challenging,Full Cross-Encoder + RAG,5,837.99,242.0,1080.0,1.0,0.6,0.3711,1.0,0.8966,0.0,0,0.7428,True,0.5574
+Q18,Saving structured data to file using standard library serialization tools,Challenging,Full Cross-Encoder + RAG,5,870.49,475.68,1346.17,1.0,0.5733,0.0817,1.0,0.8846,0.0,0,0.6638,True,0.4619
+Q01,What is a lambda function?,Exact Keyword,Query-Adaptive Hybrid + RAG,5,803.72,295.16,1098.88,1.0,1.0,0.7125,1.0,0.8571,0.0,0,0.9281,True,0.9092
+Q02,json serialization and deserializing,Exact Keyword,Query-Adaptive Hybrid + RAG,5,57.92,248.17,306.09,1.0,0.92,0.145,1.0,0.8261,0.0,0,0.7662,True,0.9002
+Q03,issubclass to check class inheritance,Exact Keyword,Query-Adaptive Hybrid + RAG,5,911.7,314.7,1226.39,1.0,1.0,0.82,1.0,0.8333,0.0,0,0.955,True,1.0
+Q04,open file in python reading and writing files,Exact Keyword,Query-Adaptive Hybrid + RAG,5,911.09,223.42,1134.52,1.0,1.0,0.4017,1.0,0.8,0.0,0,0.8504,True,0.8654
+Q05,How to create compact new sequences using mathematical transformation syntax?,Semantic,Query-Adaptive Hybrid + RAG,5,965.39,225.41,1190.81,1.0,0.775,0.2912,1.0,0.875,0.0,0,0.7665,True,0.5014
+Q06,Technique for creating iterators using custom yield execution resumption,Semantic,Query-Adaptive Hybrid + RAG,5,873.42,279.45,1152.87,1.0,0.775,0.175,1.0,0.85,0.0,0,0.7375,True,0.7211
+Q07,Converting complex nested data structures into portable text format for storage,Semantic,Query-Adaptive Hybrid + RAG,5,997.21,303.42,1300.63,1.0,0.72,0.1878,1.0,0.9231,0.0,0,0.727,True,0.8296
+Q08,How to catch and manage runtime errors safely without crashing,Semantic,Query-Adaptive Hybrid + RAG,5,860.11,294.85,1154.96,1.0,0.6571,0.23,1.0,0.8696,0.0,0,0.7218,True,0.5127
+Q09,Explain list comprehension syntax with for loop brackets,Mixed,Query-Adaptive Hybrid + RAG,5,994.79,334.86,1329.65,1.0,0.8,0.2956,1.0,0.913,0.0,0,0.7739,True,0.7233
+Q10,Handling exceptions using try except and multiple exception classes,Mixed,Query-Adaptive Hybrid + RAG,5,56.54,488.6,545.14,1.0,0.75,0.5187,1.0,0.8571,0.0,0,0.8172,True,0.8713
+Q11,Creating anonymous small functions with lambda expressions,Mixed,Query-Adaptive Hybrid + RAG,5,64.43,762.93,827.35,0.8,0.9,0.0,1.0,0.8095,0.2,1,0.655,True,0.8501
+Q12,Defining base class methods and multiple inheritance in Python classes,Mixed,Query-Adaptive Hybrid + RAG,5,843.05,248.94,1091.99,1.0,0.925,0.1304,1.0,0.8333,0.0,0,0.7639,True,0.9107
+Q13,Dictionary keys mutable lists immutable tuples associative arrays,Multi-term,Query-Adaptive Hybrid + RAG,5,25.33,267.74,293.08,1.0,1.0,0.4062,1.0,0.8636,0.0,0,0.8516,True,0.9408
+Q14,Import module names from fibo sys path functions,Multi-term,Query-Adaptive Hybrid + RAG,5,972.23,246.76,1218.99,1.0,1.0,0.5875,1.0,0.8519,0.0,0,0.8969,True,0.9309
+Q15,Passing variable positional arguments and keyword parameters using args kwargs,Multi-term,Query-Adaptive Hybrid + RAG,5,61.99,296.14,358.12,1.0,0.8667,0.3658,1.0,0.8333,0.0,0,0.8081,True,1.0
+Q16,Ways to iterate backwards over a sequence with custom stop iteration protocol,Challenging,Query-Adaptive Hybrid + RAG,5,854.73,738.36,1593.08,1.0,0.695,0.1829,1.0,0.8636,0.0,0,0.7195,True,1.0
+Q17,Modifying mutable collections versus immutable types like strings and integers,Challenging,Query-Adaptive Hybrid + RAG,5,829.09,602.29,1431.37,1.0,0.6,0.3711,1.0,0.8966,0.0,0,0.7428,True,0.5574
+Q18,Saving structured data to file using standard library serialization tools,Challenging,Query-Adaptive Hybrid + RAG,5,876.07,248.24,1124.3,1.0,0.5733,0.0817,1.0,0.8846,0.0,0,0.6638,True,0.4619

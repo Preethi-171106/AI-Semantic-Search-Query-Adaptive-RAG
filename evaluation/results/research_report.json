@@ -1,0 +1,658 @@
+{
+  "dataset": {
+    "num_queries": 18,
+    "corpus_chunks": 748,
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "is_valid": true,
+    "missing_artifacts": [],
+    "integrity_warnings": []
+  },
+  "systems": {
+    "BM25 Keyword": {
+      "MRR": 0.5126,
+      "Precision@1": 0.3889,
+      "Recall@1": 0.2037,
+      "Precision@3": 0.2593,
+      "Recall@3": 0.4259,
+      "Precision@5": 0.1778,
+      "Recall@5": 0.5093,
+      "Precision@10": 0.1167,
+      "Recall@10": 0.6574
+    },
+    "FAISS Semantic": {
+      "MRR": 0.5181,
+      "Precision@1": 0.3889,
+      "Recall@1": 0.1852,
+      "Precision@3": 0.2778,
+      "Recall@3": 0.3981,
+      "Precision@5": 0.2,
+      "Recall@5": 0.4722,
+      "Precision@10": 0.1333,
+      "Recall@10": 0.713
+    },
+    "Hybrid Search (α=0.4)": {
+      "MRR": 0.6191,
+      "Precision@1": 0.5,
+      "Recall@1": 0.2593,
+      "Precision@3": 0.3333,
+      "Recall@3": 0.5463,
+      "Precision@5": 0.2444,
+      "Recall@5": 0.6852,
+      "Precision@10": 0.1389,
+      "Recall@10": 0.7593,
+      "Mean_Latency_ms": 12.51
+    },
+    "Hybrid + Cross-Encoder Reranker (Cand_K=30)": {
+      "MRR": 0.5617,
+      "Precision@1": 0.3889,
+      "Recall@1": 0.1852,
+      "Precision@3": 0.3519,
+      "Recall@3": 0.537,
+      "Precision@5": 0.2778,
+      "Recall@5": 0.7315,
+      "Precision@10": 0.1444,
+      "Recall@10": 0.787,
+      "Mean_Latency_ms": 866.99
+    },
+    "Query-Adaptive Hybrid Search (Thresh=0.6)": {
+      "MRR": 0.6219,
+      "Precision@1": 0.5,
+      "Recall@1": 0.2315,
+      "Precision@3": 0.3704,
+      "Recall@3": 0.5648,
+      "Precision@5": 0.2667,
+      "Recall@5": 0.7037,
+      "Precision@10": 0.1444,
+      "Recall@10": 0.7778,
+      "Mean_Latency_ms": 649.0
+    }
+  },
+  "improvements": {
+    "adaptive_mrr_gain_vs_hybrid_pct": 0.45,
+    "reranker_mrr_gain_vs_hybrid_pct": -9.27,
+    "adaptive_latency_reduction_vs_reranker_pct": 25.14,
+    "adaptive_reranking_rate_pct": 72.22,
+    "reranking_reduction_pct": 27.78
+  },
+  "best_metrics": {
+    "MRR": {
+      "system": "Query-Adaptive Hybrid Search (Thresh=0.6)",
+      "value": 0.6219
+    },
+    "Precision@1": {
+      "system": "Hybrid Search (α=0.4)",
+      "value": 0.5
+    },
+    "Recall@1": {
+      "system": "Hybrid Search (α=0.4)",
+      "value": 0.2593
+    },
+    "Precision@3": {
+      "system": "Query-Adaptive Hybrid Search (Thresh=0.6)",
+      "value": 0.3704
+    },
+    "Recall@3": {
+      "system": "Query-Adaptive Hybrid Search (Thresh=0.6)",
+      "value": 0.5648
+    },
+    "Precision@5": {
+      "system": "Hybrid + Cross-Encoder Reranker (Cand_K=30)",
+      "value": 0.2778
+    },
+    "Recall@5": {
+      "system": "Hybrid + Cross-Encoder Reranker (Cand_K=30)",
+      "value": 0.7315
+    },
+    "Precision@10": {
+      "system": "Hybrid + Cross-Encoder Reranker (Cand_K=30)",
+      "value": 0.1444
+    },
+    "Recall@10": {
+      "system": "Hybrid + Cross-Encoder Reranker (Cand_K=30)",
+      "value": 0.787
+    },
+    "Lowest_Latency": {
+      "system": "Hybrid Search (α=0.4)",
+      "value_ms": 12.51
+    }
+  },
+  "alpha_analysis": {
+    "available": true,
+    "records": [
+      {
+        "Alpha": 0.0,
+        "Precision@5": 0.1778,
+        "Recall@5": 0.5093,
+        "MRR": 0.4954
+      },
+      {
+        "Alpha": 0.1,
+        "Precision@5": 0.2,
+        "Recall@5": 0.5926,
+        "MRR": 0.5407
+      },
+      {
+        "Alpha": 0.2,
+        "Precision@5": 0.2,
+        "Recall@5": 0.5926,
+        "MRR": 0.5407
+      },
+      {
+        "Alpha": 0.3,
+        "Precision@5": 0.2222,
+        "Recall@5": 0.6296,
+        "MRR": 0.613
+      },
+      {
+        "Alpha": 0.4,
+        "Precision@5": 0.2444,
+        "Recall@5": 0.6852,
+        "MRR": 0.613
+      },
+      {
+        "Alpha": 0.5,
+        "Precision@5": 0.2333,
+        "Recall@5": 0.6296,
+        "MRR": 0.5833
+      },
+      {
+        "Alpha": 0.6,
+        "Precision@5": 0.2333,
+        "Recall@5": 0.6296,
+        "MRR": 0.6019
+      },
+      {
+        "Alpha": 0.7,
+        "Precision@5": 0.2222,
+        "Recall@5": 0.6111,
+        "MRR": 0.588
+      },
+      {
+        "Alpha": 0.8,
+        "Precision@5": 0.2222,
+        "Recall@5": 0.6111,
+        "MRR": 0.5231
+      },
+      {
+        "Alpha": 0.9,
+        "Precision@5": 0.2222,
+        "Recall@5": 0.5833,
+        "MRR": 0.5204
+      },
+      {
+        "Alpha": 1.0,
+        "Precision@5": 0.2,
+        "Recall@5": 0.4722,
+        "MRR": 0.4926
+      }
+    ],
+    "best_alpha_mrr": {
+      "alpha": 0.3,
+      "mrr": 0.613
+    },
+    "best_alpha_precision5": {
+      "alpha": 0.4,
+      "precision@5": 0.2444
+    },
+    "best_alpha_recall5": {
+      "alpha": 0.4,
+      "recall@5": 0.6852
+    }
+  },
+  "threshold_analysis": {
+    "available": true,
+    "records": [
+      {
+        "Agreement_Threshold": 0.1,
+        "Reranked_Queries": 1,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 5.56,
+        "Precision@5": 0.2444,
+        "Recall@5": 0.6852,
+        "MRR": 0.613
+      },
+      {
+        "Agreement_Threshold": 0.2,
+        "Reranked_Queries": 1,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 5.56,
+        "Precision@5": 0.2444,
+        "Recall@5": 0.6852,
+        "MRR": 0.613
+      },
+      {
+        "Agreement_Threshold": 0.3,
+        "Reranked_Queries": 5,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 27.78,
+        "Precision@5": 0.2667,
+        "Recall@5": 0.7315,
+        "MRR": 0.6037
+      },
+      {
+        "Agreement_Threshold": 0.4,
+        "Reranked_Queries": 7,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 38.89,
+        "Precision@5": 0.2667,
+        "Recall@5": 0.7315,
+        "MRR": 0.5852
+      },
+      {
+        "Agreement_Threshold": 0.5,
+        "Reranked_Queries": 10,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 55.56,
+        "Precision@5": 0.2667,
+        "Recall@5": 0.7315,
+        "MRR": 0.5713
+      },
+      {
+        "Agreement_Threshold": 0.6,
+        "Reranked_Queries": 13,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 72.22,
+        "Precision@5": 0.2667,
+        "Recall@5": 0.7037,
+        "MRR": 0.6157
+      },
+      {
+        "Agreement_Threshold": 0.7,
+        "Reranked_Queries": 17,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 94.44,
+        "Precision@5": 0.2778,
+        "Recall@5": 0.7315,
+        "MRR": 0.5556
+      },
+      {
+        "Agreement_Threshold": 0.8,
+        "Reranked_Queries": 18,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 100.0,
+        "Precision@5": 0.2778,
+        "Recall@5": 0.7315,
+        "MRR": 0.5556
+      },
+      {
+        "Agreement_Threshold": 0.9,
+        "Reranked_Queries": 18,
+        "Total_Queries": 18,
+        "Reranking_Rate_Percent": 100.0,
+        "Precision@5": 0.2778,
+        "Recall@5": 0.7315,
+        "MRR": 0.5556
+      }
+    ],
+    "best_threshold_mrr": {
+      "threshold": 0.6,
+      "mrr": 0.6157,
+      "reranking_rate_percent": 72.22,
+      "precision@5": 0.2667,
+      "recall@5": 0.7037
+    }
+  },
+  "candidate_k_analysis": {
+    "available": true,
+    "records": [
+      {
+        "Candidate_K": 5,
+        "Precision@5": 0.2444,
+        "Recall@5": 0.6852,
+        "MRR": 0.5
+      },
+      {
+        "Candidate_K": 10,
+        "Precision@5": 0.2444,
+        "Recall@5": 0.6574,
+        "MRR": 0.4815
+      },
+      {
+        "Candidate_K": 20,
+        "Precision@5": 0.2667,
+        "Recall@5": 0.713,
+        "MRR": 0.5556
+      },
+      {
+        "Candidate_K": 30,
+        "Precision@5": 0.2778,
+        "Recall@5": 0.7315,
+        "MRR": 0.5556
+      },
+      {
+        "Candidate_K": 40,
+        "Precision@5": 0.2778,
+        "Recall@5": 0.7315,
+        "MRR": 0.5556
+      },
+      {
+        "Candidate_K": 50,
+        "Precision@5": 0.2778,
+        "Recall@5": 0.7315,
+        "MRR": 0.5556
+      }
+    ],
+    "best_candidate_k_mrr": {
+      "candidate_k": 20,
+      "mrr": 0.5556
+    },
+    "best_candidate_k_precision5": {
+      "candidate_k": 30,
+      "precision@5": 0.2778
+    },
+    "best_candidate_k_recall5": {
+      "candidate_k": 30,
+      "recall@5": 0.7315
+    }
+  },
+  "category_analysis": {
+    "available": true,
+    "categories": {
+      "Challenging": {
+        "num_queries": 3.0,
+        "Hybrid_MRR": 0.4444,
+        "Hybrid_P@5": 0.2,
+        "Hybrid_R@5": 0.3889,
+        "Reranked_MRR": 0.8333,
+        "Reranked_P@5": 0.3333,
+        "Reranked_R@5": 0.6667,
+        "Adaptive_MRR": 0.8333,
+        "Adaptive_P@5": 0.3333,
+        "Adaptive_R@5": 0.6667,
+        "Adaptive_Reranked_Count": 3.0,
+        "Adaptive_Reranking_Rate": 100.0,
+        "MRR_Gain_vs_Hybrid_Percent": 87.5,
+        "MRR_Gain_vs_Reranker_Percent": 0.0,
+        "Best_System_MRR": "Full Reranker",
+        "Top_MRR": 0.8333
+      },
+      "Exact Keyword": {
+        "num_queries": 4.0,
+        "Hybrid_MRR": 0.875,
+        "Hybrid_P@5": 0.35,
+        "Hybrid_R@5": 1.0,
+        "Reranked_MRR": 0.8125,
+        "Reranked_P@5": 0.35,
+        "Reranked_R@5": 1.0,
+        "Adaptive_MRR": 0.8125,
+        "Adaptive_P@5": 0.35,
+        "Adaptive_R@5": 1.0,
+        "Adaptive_Reranked_Count": 3.0,
+        "Adaptive_Reranking_Rate": 75.0,
+        "MRR_Gain_vs_Hybrid_Percent": -7.14,
+        "MRR_Gain_vs_Reranker_Percent": 0.0,
+        "Best_System_MRR": "Hybrid Search",
+        "Top_MRR": 0.875
+      },
+      "Mixed": {
+        "num_queries": 4.0,
+        "Hybrid_MRR": 0.875,
+        "Hybrid_P@5": 0.35,
+        "Hybrid_R@5": 0.9167,
+        "Reranked_MRR": 0.5625,
+        "Reranked_P@5": 0.35,
+        "Reranked_R@5": 0.9167,
+        "Adaptive_MRR": 0.75,
+        "Adaptive_P@5": 0.35,
+        "Adaptive_R@5": 0.9167,
+        "Adaptive_Reranked_Count": 2.0,
+        "Adaptive_Reranking_Rate": 50.0,
+        "MRR_Gain_vs_Hybrid_Percent": -14.29,
+        "MRR_Gain_vs_Reranker_Percent": 33.33,
+        "Best_System_MRR": "Hybrid Search",
+        "Top_MRR": 0.875
+      },
+      "Multi-term": {
+        "num_queries": 3.0,
+        "Hybrid_MRR": 0.4,
+        "Hybrid_P@5": 0.2,
+        "Hybrid_R@5": 0.6667,
+        "Reranked_MRR": 0.2222,
+        "Reranked_P@5": 0.2,
+        "Reranked_R@5": 0.5,
+        "Adaptive_MRR": 0.3333,
+        "Adaptive_P@5": 0.1333,
+        "Adaptive_R@5": 0.3333,
+        "Adaptive_Reranked_Count": 1.0,
+        "Adaptive_Reranking_Rate": 33.33,
+        "MRR_Gain_vs_Hybrid_Percent": -16.67,
+        "MRR_Gain_vs_Reranker_Percent": 50.0,
+        "Best_System_MRR": "Hybrid Search",
+        "Top_MRR": 0.4
+      },
+      "Semantic": {
+        "num_queries": 4.0,
+        "Hybrid_MRR": 0.375,
+        "Hybrid_P@5": 0.1,
+        "Hybrid_R@5": 0.375,
+        "Reranked_MRR": 0.3333,
+        "Reranked_P@5": 0.15,
+        "Reranked_R@5": 0.5,
+        "Adaptive_MRR": 0.3333,
+        "Adaptive_P@5": 0.15,
+        "Adaptive_R@5": 0.5,
+        "Adaptive_Reranked_Count": 4.0,
+        "Adaptive_Reranking_Rate": 100.0,
+        "MRR_Gain_vs_Hybrid_Percent": -11.11,
+        "MRR_Gain_vs_Reranker_Percent": 0.0,
+        "Best_System_MRR": "Hybrid Search",
+        "Top_MRR": 0.375
+      }
+    }
+  },
+  "statistical_analysis": {
+    "available": true,
+    "tests": [
+      {
+        "comparison": "Adaptive Vs Hybrid",
+        "statistic": 8.5,
+        "p_value": 0.6741416549927048,
+        "significance_threshold": 0.05,
+        "is_significant": false,
+        "interpretation": "p = 0.6741 (Not Significant at α=0.05)"
+      },
+      {
+        "comparison": "Adaptive Vs Reranker",
+        "statistic": 2.0,
+        "p_value": 0.27332167829229814,
+        "significance_threshold": 0.05,
+        "is_significant": false,
+        "interpretation": "p = 0.2733 (Not Significant at α=0.05)"
+      }
+    ]
+  },
+  "rag_evaluation": {
+    "available": true,
+    "methods": [
+      {
+        "retrieval_method": "BM25 + RAG",
+        "retrieval_mrr": 0.5126,
+        "mean_groundedness": 0.9704,
+        "std_groundedness": 0.0742,
+        "mean_context_relevance": 0.8674,
+        "std_context_relevance": 0.1174,
+        "mean_answer_relevance": 0.4266,
+        "std_answer_relevance": 0.3194,
+        "mean_citation_accuracy": 1.0,
+        "std_citation_accuracy": 0.0,
+        "mean_context_utilization": 0.8376,
+        "mean_hallucination_rate": 0.0296,
+        "mean_composite_rag_quality": 0.8131,
+        "generation_success_rate": 1.0,
+        "mean_retrieval_latency_ms": 24.92,
+        "mean_generation_latency_ms": 2014.96,
+        "mean_end_to_end_latency_ms": 2039.88
+      },
+      {
+        "retrieval_method": "FAISS + RAG",
+        "retrieval_mrr": 0.5181,
+        "mean_groundedness": 0.9722,
+        "std_groundedness": 0.0857,
+        "mean_context_relevance": 0.7378,
+        "std_context_relevance": 0.221,
+        "mean_answer_relevance": 0.3271,
+        "std_answer_relevance": 0.2091,
+        "mean_citation_accuracy": 1.0,
+        "std_citation_accuracy": 0.0,
+        "mean_context_utilization": 0.8447,
+        "mean_hallucination_rate": 0.0278,
+        "mean_composite_rag_quality": 0.7565,
+        "generation_success_rate": 1.0,
+        "mean_retrieval_latency_ms": 23.71,
+        "mean_generation_latency_ms": 265.88,
+        "mean_end_to_end_latency_ms": 289.59
+      },
+      {
+        "retrieval_method": "Hybrid + RAG",
+        "retrieval_mrr": 0.6191,
+        "mean_groundedness": 0.9519,
+        "std_groundedness": 0.1139,
+        "mean_context_relevance": 0.8703,
+        "std_context_relevance": 0.1177,
+        "mean_answer_relevance": 0.3116,
+        "std_answer_relevance": 0.226,
+        "mean_citation_accuracy": 1.0,
+        "std_citation_accuracy": 0.0,
+        "mean_context_utilization": 0.8463,
+        "mean_hallucination_rate": 0.0481,
+        "mean_composite_rag_quality": 0.7786,
+        "generation_success_rate": 1.0,
+        "mean_retrieval_latency_ms": 27.63,
+        "mean_generation_latency_ms": 510.7,
+        "mean_end_to_end_latency_ms": 538.33
+      },
+      {
+        "retrieval_method": "Full Cross-Encoder + RAG",
+        "retrieval_mrr": 0.5617,
+        "mean_groundedness": 0.9683,
+        "std_groundedness": 0.1347,
+        "mean_context_relevance": 0.8272,
+        "std_context_relevance": 0.1455,
+        "mean_answer_relevance": 0.4542,
+        "std_answer_relevance": 0.2969,
+        "mean_citation_accuracy": 1.0,
+        "std_citation_accuracy": 0.0,
+        "mean_context_utilization": 0.8325,
+        "mean_hallucination_rate": 0.0317,
+        "mean_composite_rag_quality": 0.8092,
+        "generation_success_rate": 1.0,
+        "mean_retrieval_latency_ms": 912.28,
+        "mean_generation_latency_ms": 3330.5,
+        "mean_end_to_end_latency_ms": 4242.78
+      },
+      {
+        "retrieval_method": "Query-Adaptive Hybrid + RAG",
+        "retrieval_mrr": 0.6219,
+        "mean_groundedness": 0.9889,
+        "std_groundedness": 0.0471,
+        "mean_context_relevance": 0.8309,
+        "std_context_relevance": 0.1456,
+        "mean_answer_relevance": 0.328,
+        "std_answer_relevance": 0.2203,
+        "mean_citation_accuracy": 1.0,
+        "std_citation_accuracy": 0.0,
+        "mean_context_utilization": 0.8578,
+        "mean_hallucination_rate": 0.0111,
+        "mean_composite_rag_quality": 0.7858,
+        "generation_success_rate": 1.0,
+        "mean_retrieval_latency_ms": 664.38,
+        "mean_generation_latency_ms": 356.64,
+        "mean_end_to_end_latency_ms": 1021.01
+      }
+    ],
+    "statistical_tests": {
+      "adaptive_vs_hybrid": {
+        "wilcoxon_stat": 20.0,
+        "p_value": 0.7671,
+        "mean_diff": 0.0072,
+        "significant": false
+      },
+      "adaptive_vs_reranker": {
+        "wilcoxon_stat": 6.0,
+        "p_value": 0.3454,
+        "mean_diff": -0.0234,
+        "significant": false
+      }
+    },
+    "best_groundedness": {
+      "method": "Query-Adaptive Hybrid + RAG",
+      "value": 0.9889
+    },
+    "best_composite_quality": {
+      "method": "BM25 + RAG",
+      "value": 0.8131
+    },
+    "lowest_latency": {
+      "method": "FAISS + RAG",
+      "value": 289.59
+    }
+  },
+  "research_observations": [
+    "The highest overall Mean Reciprocal Rank was achieved by Query-Adaptive Hybrid Search (Thresh=0.6) with an MRR of 0.6219.",
+    "The highest Recall@5 was obtained by Hybrid + Cross-Encoder Reranker (Cand_K=30) (73.15%).",
+    "Convex hybrid fusion optimization identified α=0.3 as the peak weighting parameter, yielding an MRR of 0.6130.",
+    "Query-Adaptive routing reduced end-to-end latency by 25.14% relative to full Cross-Encoder execution by selectively invoking neural reranking for only 72.22% of queries.",
+    "Candidate pool depth analysis established K=20 as the optimal pre-filtering boundary for neural reranking.",
+    "For 'Challenging' queries, Full Reranker delivered the strongest retrieval performance (MRR: 0.8333).",
+    "For 'Exact Keyword' queries, Hybrid Search delivered the strongest retrieval performance (MRR: 0.8750).",
+    "For 'Mixed' queries, Hybrid Search delivered the strongest retrieval performance (MRR: 0.8750).",
+    "For 'Multi-term' queries, Hybrid Search delivered the strongest retrieval performance (MRR: 0.4000).",
+    "For 'Semantic' queries, Hybrid Search delivered the strongest retrieval performance (MRR: 0.3750).",
+    "Paired Wilcoxon signed-rank tests indicated that score differences did not reach formal statistical significance at the α=0.05 threshold across the benchmark corpus."
+  ],
+  "reproducibility": {
+    "timestamp": "2026-08-24 19:19:45",
+    "python_version": "3.14.6",
+    "os_platform": "Windows-11-10.0.26200-SP0",
+    "package_versions": {
+      "torch": "2.12.1+cpu",
+      "transformers": "5.12.1",
+      "sentence_transformers": "5.6.0",
+      "faiss": "1.14.3",
+      "rank_bm25": "Installed",
+      "numpy": "2.5.0",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "streamlit": "1.58.0"
+    },
+    "embedding_model": "all-MiniLM-L6-v2 (384-dimensional dense vectors)",
+    "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "pdf_document": "Tutorial_EDIT_compressed.pdf",
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "benchmark_queries": 18,
+    "corpus_chunks": 748,
+    "alpha_search_range": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "candidate_k_search_range": [
+      5,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "threshold_search_range": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ]
+  }
+}

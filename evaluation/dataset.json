@@ -1,0 +1,146 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "What is a lambda function?",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Exact Keyword",
+    "difficulty": "Easy",
+    "relevant_chunks": [131, 132]
+  },
+  {
+    "query_id": "Q02",
+    "query": "json serialization and deserializing",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Exact Keyword",
+    "difficulty": "Easy",
+    "relevant_chunks": [286, 287]
+  },
+  {
+    "query_id": "Q03",
+    "query": "issubclass to check class inheritance",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Exact Keyword",
+    "difficulty": "Medium",
+    "relevant_chunks": [380, 381]
+  },
+  {
+    "query_id": "Q04",
+    "query": "open file in python reading and writing files",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Exact Keyword",
+    "difficulty": "Easy",
+    "relevant_chunks": [271]
+  },
+  {
+    "query_id": "Q05",
+    "query": "How to create compact new sequences using mathematical transformation syntax?",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Semantic",
+    "difficulty": "Medium",
+    "relevant_chunks": [156]
+  },
+  {
+    "query_id": "Q06",
+    "query": "Technique for creating iterators using custom yield execution resumption",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Semantic",
+    "difficulty": "Hard",
+    "relevant_chunks": [398]
+  },
+  {
+    "query_id": "Q07",
+    "query": "Converting complex nested data structures into portable text format for storage",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Semantic",
+    "difficulty": "Medium",
+    "relevant_chunks": [286, 287]
+  },
+  {
+    "query_id": "Q08",
+    "query": "How to catch and manage runtime errors safely without crashing",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Semantic",
+    "difficulty": "Easy",
+    "relevant_chunks": [300, 301, 307]
+  },
+  {
+    "query_id": "Q09",
+    "query": "Explain list comprehension syntax with for loop brackets",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Mixed",
+    "difficulty": "Medium",
+    "relevant_chunks": [156]
+  },
+  {
+    "query_id": "Q10",
+    "query": "Handling exceptions using try except and multiple exception classes",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Mixed",
+    "difficulty": "Medium",
+    "relevant_chunks": [300, 301, 302]
+  },
+  {
+    "query_id": "Q11",
+    "query": "Creating anonymous small functions with lambda expressions",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Mixed",
+    "difficulty": "Easy",
+    "relevant_chunks": [131, 132]
+  },
+  {
+    "query_id": "Q12",
+    "query": "Defining base class methods and multiple inheritance in Python classes",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Mixed",
+    "difficulty": "Hard",
+    "relevant_chunks": [380, 381]
+  },
+  {
+    "query_id": "Q13",
+    "query": "Dictionary keys mutable lists immutable tuples associative arrays",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Multi-term",
+    "difficulty": "Medium",
+    "relevant_chunks": [177, 178]
+  },
+  {
+    "query_id": "Q14",
+    "query": "Import module names from fibo sys path functions",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Multi-term",
+    "difficulty": "Easy",
+    "relevant_chunks": [205]
+  },
+  {
+    "query_id": "Q15",
+    "query": "Passing variable positional arguments and keyword parameters using args kwargs",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Multi-term",
+    "difficulty": "Hard",
+    "relevant_chunks": [123, 125]
+  },
+  {
+    "query_id": "Q16",
+    "query": "Ways to iterate backwards over a sequence with custom stop iteration protocol",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Challenging",
+    "difficulty": "Hard",
+    "relevant_chunks": [397, 398]
+  },
+  {
+    "query_id": "Q17",
+    "query": "Modifying mutable collections versus immutable types like strings and integers",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Challenging",
+    "difficulty": "Medium",
+    "relevant_chunks": [78, 178]
+  },
+  {
+    "query_id": "Q18",
+    "query": "Saving structured data to file using standard library serialization tools",
+    "document": "Tutorial_EDIT_compressed.pdf",
+    "category": "Challenging",
+    "difficulty": "Medium",
+    "relevant_chunks": [285, 286, 287]
+  }
+]

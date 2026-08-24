@@ -1,0 +1,122 @@
+{
+  "benchmark_queries_count": 18,
+  "document_chunks_count": 748,
+  "evaluated_methods": [
+    "BM25 + RAG",
+    "FAISS + RAG",
+    "Hybrid + RAG",
+    "Full Cross-Encoder + RAG",
+    "Query-Adaptive Hybrid + RAG"
+  ],
+  "statistical_tests": {
+    "adaptive_vs_hybrid": {
+      "wilcoxon_stat": 20.0,
+      "p_value": 0.7671,
+      "mean_diff": 0.0072,
+      "significant": false
+    },
+    "adaptive_vs_reranker": {
+      "wilcoxon_stat": 6.0,
+      "p_value": 0.3454,
+      "mean_diff": -0.0234,
+      "significant": false
+    }
+  },
+  "method_summaries": [
+    {
+      "retrieval_method": "BM25 + RAG",
+      "retrieval_mrr": 0.5126,
+      "mean_groundedness": 0.9704,
+      "std_groundedness": 0.0742,
+      "mean_context_relevance": 0.8674,
+      "std_context_relevance": 0.1174,
+      "mean_answer_relevance": 0.4266,
+      "std_answer_relevance": 0.3194,
+      "mean_citation_accuracy": 1.0,
+      "std_citation_accuracy": 0.0,
+      "mean_context_utilization": 0.8376,
+      "mean_hallucination_rate": 0.0296,
+      "mean_composite_rag_quality": 0.8131,
+      "generation_success_rate": 1.0,
+      "mean_retrieval_latency_ms": 24.92,
+      "mean_generation_latency_ms": 2014.96,
+      "mean_end_to_end_latency_ms": 2039.88
+    },
+    {
+      "retrieval_method": "FAISS + RAG",
+      "retrieval_mrr": 0.5181,
+      "mean_groundedness": 0.9722,
+      "std_groundedness": 0.0857,
+      "mean_context_relevance": 0.7378,
+      "std_context_relevance": 0.221,
+      "mean_answer_relevance": 0.3271,
+      "std_answer_relevance": 0.2091,
+      "mean_citation_accuracy": 1.0,
+      "std_citation_accuracy": 0.0,
+      "mean_context_utilization": 0.8447,
+      "mean_hallucination_rate": 0.0278,
+      "mean_composite_rag_quality": 0.7565,
+      "generation_success_rate": 1.0,
+      "mean_retrieval_latency_ms": 23.71,
+      "mean_generation_latency_ms": 265.88,
+      "mean_end_to_end_latency_ms": 289.59
+    },
+    {
+      "retrieval_method": "Hybrid + RAG",
+      "retrieval_mrr": 0.6191,
+      "mean_groundedness": 0.9519,
+      "std_groundedness": 0.1139,
+      "mean_context_relevance": 0.8703,
+      "std_context_relevance": 0.1177,
+      "mean_answer_relevance": 0.3116,
+      "std_answer_relevance": 0.226,
+      "mean_citation_accuracy": 1.0,
+      "std_citation_accuracy": 0.0,
+      "mean_context_utilization": 0.8463,
+      "mean_hallucination_rate": 0.0481,
+      "mean_composite_rag_quality": 0.7786,
+      "generation_success_rate": 1.0,
+      "mean_retrieval_latency_ms": 27.63,
+      "mean_generation_latency_ms": 510.7,
+      "mean_end_to_end_latency_ms": 538.33
+    },
+    {
+      "retrieval_method": "Full Cross-Encoder + RAG",
+      "retrieval_mrr": 0.5617,
+      "mean_groundedness": 0.9683,
+      "std_groundedness": 0.1347,
+      "mean_context_relevance": 0.8272,
+      "std_context_relevance": 0.1455,
+      "mean_answer_relevance": 0.4542,
+      "std_answer_relevance": 0.2969,
+      "mean_citation_accuracy": 1.0,
+      "std_citation_accuracy": 0.0,
+      "mean_context_utilization": 0.8325,
+      "mean_hallucination_rate": 0.0317,
+      "mean_composite_rag_quality": 0.8092,
+      "generation_success_rate": 1.0,
+      "mean_retrieval_latency_ms": 912.28,
+      "mean_generation_latency_ms": 3330.5,
+      "mean_end_to_end_latency_ms": 4242.78
+    },
+    {
+      "retrieval_method": "Query-Adaptive Hybrid + RAG",
+      "retrieval_mrr": 0.6219,
+      "mean_groundedness": 0.9889,
+      "std_groundedness": 0.0471,
+      "mean_context_relevance": 0.8309,
+      "std_context_relevance": 0.1456,
+      "mean_answer_relevance": 0.328,
+      "std_answer_relevance": 0.2203,
+      "mean_citation_accuracy": 1.0,
+      "std_citation_accuracy": 0.0,
+      "mean_context_utilization": 0.8578,
+      "mean_hallucination_rate": 0.0111,
+      "mean_composite_rag_quality": 0.7858,
+      "generation_success_rate": 1.0,
+      "mean_retrieval_latency_ms": 664.38,
+      "mean_generation_latency_ms": 356.64,
+      "mean_end_to_end_latency_ms": 1021.01
+    }
+  ]
+}
